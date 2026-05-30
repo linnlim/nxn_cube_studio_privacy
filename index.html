@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NxN Cube Studio — Privacy Policy</title>
+<meta name="description" content="Privacy policy for NxN Cube Studio, a desktop app for painting, checking, and solving NxN twisty puzzles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400&family=Spectral:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23181a20'/><g fill='none'><rect x='20' y='20' width='17' height='17' rx='3' fill='%23e03a3e'/><rect x='42' y='20' width='17' height='17' rx='3' fill='%23f4f4f2'/><rect x='64' y='20' width='17' height='17' rx='3' fill='%23009e60'/><rect x='20' y='42' width='17' height='17' rx='3' fill='%23ffd500'/><rect x='42' y='42' width='17' height='17' rx='3' fill='%23e8a838'/><rect x='64' y='42' width='17' height='17' rx='3' fill='%230051ba'/><rect x='20' y='64' width='17' height='17' rx='3' fill='%23f4f4f2'/><rect x='42' y='64' width='17' height='17' rx='3' fill='%23009e60'/><rect x='64' y='64' width='17' height='17' rx='3' fill='%23e03a3e'/></g></svg>">
+<style>
+  :root{
+    --bg:#16140f;
+    --panel:#1e1b16;
+    --ink:#f1ece2;
+    --dim:#a59c8c;
+    --gold:#e8a838;
+    --line:#332d23;
+    --maxw:46rem;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:
+      radial-gradient(60rem 40rem at 80% -10%, #251f16 0%, transparent 60%),
+      radial-gradient(50rem 30rem at -10% 10%, #1c2a22 0%, transparent 55%),
+      var(--bg);
+    color:var(--ink);
+    font-family:"Spectral", Georgia, "Times New Roman", serif;
+    font-size:1.06rem;
+    line-height:1.72;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:clamp(2rem,5vw,5rem) 1.4rem 5rem}
+
+  /* header */
+  header{margin-bottom:2.6rem;animation:rise .7s ease both}
+  .tiles{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:5px;
+    width:64px;height:64px;margin-bottom:1.5rem;
+    padding:6px;border-radius:12px;background:#181a20;
+    box-shadow:0 10px 30px -12px #000, inset 0 0 0 1px #2a2620;
+  }
+  .tiles span{border-radius:4px;display:block}
+  .eyebrow{
+    font-family:"Fraunces",serif;font-style:italic;color:var(--gold);
+    letter-spacing:.02em;font-size:1rem;margin:0 0 .35rem;
+  }
+  h1{
+    font-family:"Fraunces",serif;font-weight:600;
+    font-size:clamp(2.1rem,6vw,3.1rem);line-height:1.05;
+    margin:0 0 1rem;letter-spacing:-.01em;
+  }
+  .updated{color:var(--dim);font-size:.95rem;margin:0}
+  .lede{
+    margin:1.6rem 0 0;padding:1.2rem 1.4rem;border-left:3px solid var(--gold);
+    background:linear-gradient(90deg,rgba(232,168,56,.07),transparent);
+    border-radius:0 8px 8px 0;color:#e8e2d6;
+  }
+
+  /* sections */
+  section{
+    border-top:1px solid var(--line);padding-top:1.7rem;margin-top:1.7rem;
+    animation:rise .7s ease both;
+  }
+  h2{
+    font-family:"Fraunces",serif;font-weight:600;
+    font-size:1.4rem;margin:0 0 .55rem;color:#fff;letter-spacing:-.005em;
+  }
+  p{margin:.55rem 0}
+  a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(232,168,56,.4)}
+  a:hover{border-bottom-color:var(--gold)}
+  code{
+    font-family:ui-monospace,"Cascadia Code",Consolas,monospace;
+    font-size:.86em;background:#0f0d0a;border:1px solid var(--line);
+    padding:.08em .4em;border-radius:5px;color:#e8e2d6;
+  }
+  footer{
+    margin-top:3rem;padding-top:1.4rem;border-top:1px solid var(--line);
+    color:var(--dim);font-size:.9rem;display:flex;justify-content:space-between;
+    flex-wrap:wrap;gap:.6rem;
+  }
+  /* staggered reveal */
+  header{animation-delay:.02s}
+  section:nth-of-type(1){animation-delay:.10s}
+  section:nth-of-type(2){animation-delay:.16s}
+  section:nth-of-type(3){animation-delay:.22s}
+  section:nth-of-type(4){animation-delay:.28s}
+  section:nth-of-type(5){animation-delay:.34s}
+  section:nth-of-type(6){animation-delay:.40s}
+  section:nth-of-type(7){animation-delay:.46s}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <div class="tiles" aria-hidden="true">
+      <span style="background:#e03a3e"></span><span style="background:#f4f4f2"></span><span style="background:#009e60"></span>
+      <span style="background:#ffd500"></span><span style="background:#e8a838"></span><span style="background:#0051ba"></span>
+      <span style="background:#f4f4f2"></span><span style="background:#009e60"></span><span style="background:#e03a3e"></span>
+    </div>
+    <p class="eyebrow">NxN Cube Studio</p>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: 30 May 2026</p>
+    <p class="lede">NxN Cube Studio does not collect, store, or transmit any personal information. Everything you do in the app stays on your own device. There are no user accounts, no analytics, no advertising, and no tracking, and we operate no servers that receive your data.</p>
+  </header>
+
+  <section>
+    <h2>About this app</h2>
+    <p>NxN Cube Studio (“the app”) is a desktop application for painting, checking, and solving NxN twisty puzzles, published by Linn Lim (“we”, “us”). This policy explains how the app handles information.</p>
+  </section>
+
+  <section>
+    <h2>Camera / webcam</h2>
+    <p>The app includes an optional “Scan face with webcam” feature. If you choose to use it, the app accesses your camera only while the scan window is open, and uses the live frames solely to detect the colors of the cube face you hold up to the camera. These frames are processed entirely on your device. The app does not save, upload, share, or transmit any camera image or video. Closing the scan window releases the camera. You can use every other part of the app without granting camera access.</p>
+  </section>
+
+  <section>
+    <h2>Images you import</h2>
+    <p>The “Import face from image” feature reads only the image files you explicitly select. They are processed on your device to detect cube colors and are never uploaded or shared.</p>
+  </section>
+
+  <section>
+    <h2>Network use</h2>
+    <p>To solve larger cubes, the app downloads precomputed “lookup table” data files from a public storage location (Amazon S3) the first time you solve each cube size. These are one-way downloads of generic puzzle-solving data. The app does not send your cube designs, camera images, usage data, or any personal information over the network. Downloaded tables are cached locally on your device for reuse.</p>
+  </section>
+
+  <section>
+    <h2>Data stored on your device</h2>
+    <p>The app stores downloaded lookup tables and temporary solver files in your local application-data and temporary folders (for example, under <code>%LOCALAPPDATA%</code>). This data stays on your device, is not transmitted to us or anyone else, and you may delete it at any time.</p>
+  </section>
+
+  <section>
+    <h2>Children’s privacy</h2>
+    <p>The app does not knowingly collect any information from anyone, including children.</p>
+  </section>
+
+  <section>
+    <h2>Changes &amp; contact</h2>
+    <p>We may update this policy from time to time; the “Last updated” date above reflects the most recent revision.</p>
+    <p>If you have questions about this policy, contact <a href="mailto:linnlim123@gmail.com">linnlim123@gmail.com</a>.</p>
+  </section>
+
+  <footer>
+    <span>© 2026 Linn Lim</span>
+    <span>NxN Cube Studio</span>
+  </footer>
+</main>
+</body>
+</html>
